@@ -2,7 +2,7 @@
 
 > **Ingeniería de Software Distribuida**
 
-En **TreeAxes** diseñamos y desarrollamos soluciones de software con una visión distribuida, moderna y orientada a las personas. Convertimos ideas y desafíos tecnológicos en productos digitales claros, escalables y sostenibles.
+En **TreeAxes** diseñamos y desarrollamos soluciones de software con una visión distribuida, moderna y orientada a las personas. Convertimos ideas y desafíos tecnológicos en Software claro, escalable y sostenible.
 
 ## Qué hacemos
 
